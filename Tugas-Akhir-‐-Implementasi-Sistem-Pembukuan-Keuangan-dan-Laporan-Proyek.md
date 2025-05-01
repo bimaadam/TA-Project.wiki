@@ -10,5 +10,5 @@ This project is designed to implement a financial bookkeeping and project report
 
 ## Technologies
 - **Frontend**: Next.js, TypeScript
-- **Backend**: Node.js
+- **Backend**: Node.js, ExpressJs
 - **Database**: PostgreSQL
